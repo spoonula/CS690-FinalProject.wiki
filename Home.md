@@ -35,7 +35,7 @@ This system will provide a way to maintain an inventory of personal belongings, 
 - [FR5.2: The system shall allow the user to generate the inventory report with or without loaned items included.](https://github.com/spoonula/CS690-FinalProject/issues/21)
 - [FR5.3: The system shall generate a CSV report listing loaned items, borrower names, loan dates, expected return dates, and overdue status.](https://github.com/spoonula/CS690-FinalProject/issues/22)
 
-### Non-Functional Requirements
+## Non-Functional Requirements
 
 - [NFR1: Usability- The system shall provide clear console prompts and messages so that a user with basic computer skills can complete common tasks without special training.](https://github.com/spoonula/CS690-FinalProject/issues/23)
 - [NFR2: Performance- The system shall display search results and menu responses within 2 seconds under normal usage conditions.](https://github.com/spoonula/CS690-FinalProject/issues/24)
@@ -43,7 +43,7 @@ This system will provide a way to maintain an inventory of personal belongings, 
 - [NFR4: Reliability- The system shall store and retrieve item, location, borrower, and loan data consistently without data corruption during normal operation.](https://github.com/spoonula/CS690-FinalProject/issues/26)
 - [NFR5: Maintainability- The system shall be organized into logical components so that future updates can be made more easily.](https://github.com/spoonula/CS690-FinalProject/issues/27)
 
-### Constraints
+## Constraints
 
 - C1: The user interface shall be console-based.
 - C2: The software shall be developed using .NET 10.
