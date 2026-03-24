@@ -25,23 +25,23 @@ This system will provide a way to maintain an inventory of personal belongings, 
 - [FR4.1: The system shall allow the user to create a new borrower.](https://github.com/spoonula/CS690-FinalProject/issues/12)
 - [FR4.2: The system shall allow the user to update the name of a borrower.](https://github.com/spoonula/CS690-FinalProject/issues/13)
 - [FR4.3: The system shall allow the user to delete a borrower if no items are currently loaned to that borrower.](https://github.com/spoonula/CS690-FinalProject/issues/14)
-- [FR4.4: The system shall prevent the user from deleting a borrower if one or more items are currently loaned to that borrower.](https://github.com/spoonula/CS690-FinalProject/issues/15)
-- [FR4.5: The system shall allow the user to mark an item as loaned.](https://github.com/spoonula/CS690-FinalProject/issues/16)
-- [FR4.6: The system shall allow the user to record the borrower name, loan date, and expected return date for a loaned item.](https://github.com/spoonula/CS690-FinalProject/issues/17)
-- [FR4.7: The system shall allow the user to mark a loaned item as returned.](https://github.com/spoonula/CS690-FinalProject/issues/18)
+- [FR4.4: The system shall prevent the user from deleting a borrower if one or more items are currently loaned to that borrower.](https://github.com/spoonula/CS690-FinalProject/issues/16)
+- [FR4.5: The system shall allow the user to mark an item as loaned.](https://github.com/spoonula/CS690-FinalProject/issues/17)
+- [FR4.6: The system shall allow the user to record the borrower name, loan date, and expected return date for a loaned item.](https://github.com/spoonula/CS690-FinalProject/issues/18)
+- [FR4.7: The system shall allow the user to mark a loaned item as returned.](https://github.com/spoonula/CS690-FinalProject/issues/19)
 
 #### UC5: Generate Reports
-- [FR5.1: The system shall generate a CSV report listing items with their location and estimated value.](https://github.com/spoonula/CS690-FinalProject/issues/19)
-- [FR5.2: The system shall allow the user to generate the inventory report with or without loaned items included.](https://github.com/spoonula/CS690-FinalProject/issues/20)
-- [FR5.3: The system shall generate a CSV report listing loaned items, borrower names, loan dates, expected return dates, and overdue status.](https://github.com/spoonula/CS690-FinalProject/issues/21)
+- [FR5.1: The system shall generate a CSV report listing items with their location and estimated value.](https://github.com/spoonula/CS690-FinalProject/issues/20)
+- [FR5.2: The system shall allow the user to generate the inventory report with or without loaned items included.](https://github.com/spoonula/CS690-FinalProject/issues/21)
+- [FR5.3: The system shall generate a CSV report listing loaned items, borrower names, loan dates, expected return dates, and overdue status.](https://github.com/spoonula/CS690-FinalProject/issues/22)
 
 ### Non-Functional Requirements
 
-- [NFR1: Usability- The system shall provide clear console prompts and messages so that a user with basic computer skills can complete common tasks without special training.](https://github.com/spoonula/CS690-FinalProject/issues/22)
-- [NFR2: Performance- The system shall display search results and menu responses within 2 seconds under normal usage conditions.](https://github.com/spoonula/CS690-FinalProject/issues/23)
-- [NFR3: Data Accuracy / Validation- The system shall validate user input and reject invalid data, including blank required fields, negative item values, and invalid dates.](https://github.com/spoonula/CS690-FinalProject/issues/24)
-- [NFR4: Reliability- The system shall store and retrieve item, location, borrower, and loan data consistently without data corruption during normal operation.](https://github.com/spoonula/CS690-FinalProject/issues/25)
-- [NFR5: Maintainability- The system shall be organized into logical components so that future updates can be made more easily.](https://github.com/spoonula/CS690-FinalProject/issues/26)
+- [NFR1: Usability- The system shall provide clear console prompts and messages so that a user with basic computer skills can complete common tasks without special training.](https://github.com/spoonula/CS690-FinalProject/issues/23)
+- [NFR2: Performance- The system shall display search results and menu responses within 2 seconds under normal usage conditions.](https://github.com/spoonula/CS690-FinalProject/issues/24)
+- [NFR3: Data Accuracy / Validation- The system shall validate user input and reject invalid data, including blank required fields, negative item values, and invalid dates.](https://github.com/spoonula/CS690-FinalProject/issues/25)
+- [NFR4: Reliability- The system shall store and retrieve item, location, borrower, and loan data consistently without data corruption during normal operation.](https://github.com/spoonula/CS690-FinalProject/issues/26)
+- [NFR5: Maintainability- The system shall be organized into logical components so that future updates can be made more easily.](https://github.com/spoonula/CS690-FinalProject/issues/27)
 
 ### Constraints
 
