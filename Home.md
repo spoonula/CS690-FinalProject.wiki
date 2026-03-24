@@ -48,3 +48,7 @@ This system will provide a way to maintain an inventory of personal belongings, 
 - C1: The user interface shall be console-based.
 - C2: The software shall be developed using .NET 10.
 - C3: The system is intended for a single-user academic project environment.
+
+## Prototype
+
+Prototype is available here: (https://excalidraw.com/#json=zSCtXnXxpj8PU7PgjYQ-k,EGQ2Qh5Yoqz00rRuOo_UkQ)
