@@ -2,19 +2,19 @@
 
 **Scenario: A Day in the Life of Ben**
 
-**Morning**
+**Morning**\
 Ben wakes up and decides to reorganize his storage closet. As he pulls out boxes, he realizes he has multiple tools and gadgets he forgot he owned. “Do I really need three tape measures?”hemutters.
 
-**Late Morning**
+**Late Morning**\
 While checking his home office, Ben notices his printerisn’tworking. “Didn’t I buy a spare ink cartridge last year?” He searches through drawers butcan’tfind it. “I wish I had a way to keep track of what I have and where I store it.”
 
-**Lunch**
+**Lunch**\
 Over lunch, Ben chats with a friend who recently made an insurance claim after a fire. “I had to list everything I lost, and I couldn’t remember half of it,” they say. Ben realizes he has no record of the value of his belongings in case of an emergency.
 
-**Afternoon**
+**Afternoon**\
 Later, Ben shops online for home supplies. He considers buying a new drill but hesitates. “Wait… did I lend mine to a friend? Or is it just buried somewhere in the garage?” He has no way to track loaned or misplaced items.
 
-**Evening**
+**Evening**\
 As Ben relaxes in the evening, he thinks about how much easier life would be if he had a system tologhis belongings, track their location, and record their value for insurance purposes. “If I had a tool to organize my home inventory, I’d save time, money, and stress,” he resolves.
 
 
