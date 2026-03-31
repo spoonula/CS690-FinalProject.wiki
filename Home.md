@@ -79,4 +79,4 @@ Prototype is available here: (https://excalidraw.com/#json=zSCtXnXxpj8PU7PgjYQ-k
 - **priority: low** are items to round out the application and complete the functional requirements. These are to be done in the second iteration.
 
 ## Design
-[Domain Model](https://github.com/spoonula/CS690-FinalProject/wiki/Domain-Model)
+- [Domain Model](https://github.com/spoonula/CS690-FinalProject/wiki/Domain-Model)
