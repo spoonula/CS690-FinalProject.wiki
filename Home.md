@@ -77,3 +77,6 @@ Prototype is available here: (https://excalidraw.com/#json=zSCtXnXxpj8PU7PgjYQ-k
 - **priority: high** are items of most critical functionality that when completed will form a rudimentary app that meets the most essential requirements. These are to be done in the first iteration.
 - **priority: medium** are items of importance especially pertaining to the user's ability to use the application longer term (such as editing and deleting data). These are to be split between the first and second iterations.
 - **priority: low** are items to round out the application and complete the functional requirements. These are to be done in the second iteration.
+
+## Design
+[Domain Model](https://github.com/spoonula/CS690-FinalProject/wiki/Domain-Model)
