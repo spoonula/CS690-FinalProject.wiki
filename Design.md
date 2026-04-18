@@ -18,3 +18,7 @@
 
 ### UC5
 <img width="513" height="496" alt="CS 690 Final Activity UC5" src="https://github.com/user-attachments/assets/b5475b06-9baa-47cb-94f5-057b8f565265" />
+
+## Architecture Diagram
+
+<img width="602" height="194" alt="CS690 Final Architecture (1)" src="https://github.com/user-attachments/assets/669ed276-1809-4dbd-9096-2982b3710b56" />
