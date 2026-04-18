@@ -12,3 +12,6 @@
 
 ### UC3
 <img width="99" height="324" alt="CS690 Final Activity UC3" src="https://github.com/user-attachments/assets/efd5f877-28f8-4252-803f-f3b201c2df3a" />
+
+### UC4
+<img width="681" height="464" alt="CS690 Final Activity UC4" src="https://github.com/user-attachments/assets/2f44d60f-951a-4c59-b671-a3819afddd31" />
