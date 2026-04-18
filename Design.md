@@ -21,7 +21,7 @@
 
 ## UI
 
-<img width="2454" height="4849" alt="Untitled-2026-03-24-0640" src="https://github.com/user-attachments/assets/a96df085-601b-40b6-b18d-c576db7cbf3a" />
+<img width="731" height="5080" alt="Untitled-2026-03-24-0640" src="https://github.com/user-attachments/assets/8a2f00c8-288d-4662-ba7d-4bce144bab2d" />
 
 [Diagram in Excalidraw](https://excalidraw.com/#json=EgS7x431amCjMWUU7jDIx,HyU-ey_lqCWNBU8OOskccA)
 
@@ -29,5 +29,4 @@
 
 <img width="994" height="342" alt="Untitled-2026-03-24-0640" src="https://github.com/user-attachments/assets/05879507-6573-4d2b-aef5-6262710ef363" />
 
-
-[Diagram in Excalidraw](https://excalidraw.com/#json=pTs58CKFFiJ8FL-zIft45,L5xUycmzNJRQ34JNTFmRKg)
+[Diagram in Excalidraw](https://excalidraw.com/#json=EgS7x431amCjMWUU7jDIx,HyU-ey_lqCWNBU8OOskccA)
