@@ -21,4 +21,7 @@
 
 ## Architecture Diagram
 
-<img width="602" height="194" alt="CS690 Final Architecture (1)" src="https://github.com/user-attachments/assets/669ed276-1809-4dbd-9096-2982b3710b56" />
+<img width="994" height="342" alt="Untitled-2026-03-24-0640" src="https://github.com/user-attachments/assets/05879507-6573-4d2b-aef5-6262710ef363" />
+
+
+[Diagram in Excalidraw](https://excalidraw.com/#json=pTs58CKFFiJ8FL-zIft45,L5xUycmzNJRQ34JNTFmRKg)
