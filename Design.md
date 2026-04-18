@@ -8,3 +8,6 @@
 
 ### UC2
 <img width="681" height="461" alt="CS690 Final Activity UC2 (1)" src="https://github.com/user-attachments/assets/5ae04a68-c24b-4be7-8bb4-fc7cd5c9b7b6" />
+
+### UC3
+<img width="99" height="324" alt="CS690 Final Activity UC3" src="https://github.com/user-attachments/assets/efd5f877-28f8-4252-803f-f3b201c2df3a" />
