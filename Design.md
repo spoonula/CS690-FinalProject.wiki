@@ -19,6 +19,12 @@
 ### UC5
 <img width="513" height="496" alt="CS 690 Final Activity UC5" src="https://github.com/user-attachments/assets/b5475b06-9baa-47cb-94f5-057b8f565265" />
 
+## UI
+
+<img width="2454" height="4849" alt="Untitled-2026-03-24-0640" src="https://github.com/user-attachments/assets/a96df085-601b-40b6-b18d-c576db7cbf3a" />
+
+[Diagram in Excalidraw](https://excalidraw.com/#json=EgS7x431amCjMWUU7jDIx,HyU-ey_lqCWNBU8OOskccA)
+
 ## Architecture Diagram
 
 <img width="994" height="342" alt="Untitled-2026-03-24-0640" src="https://github.com/user-attachments/assets/05879507-6573-4d2b-aef5-6262710ef363" />
