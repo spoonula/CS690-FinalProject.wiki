@@ -7,4 +7,4 @@
 <img width="693" height="688" alt="CS690 Final Activity UC1" src="https://github.com/user-attachments/assets/c7f59242-6590-421a-95dc-0a7c6f02df22" />
 
 ### UC2
-<img width="681" height="461" alt="CS690 Final Activity UC2" src="https://github.com/user-attachments/assets/af669ae0-18f7-4cfd-910b-ef0f243d2d33" />
+<img width="681" height="461" alt="CS690 Final Activity UC2 (1)" src="https://github.com/user-attachments/assets/5ae04a68-c24b-4be7-8bb4-fc7cd5c9b7b6" />
