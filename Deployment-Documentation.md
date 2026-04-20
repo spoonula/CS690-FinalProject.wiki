@@ -30,7 +30,9 @@ dotnet --version
 
 ## Run the Application
 
-From the project directory, run:
+Open a terminal and navigate to the extracted project folder (InventoryApp)
+
+Then run:
 
 ```
 dotnet run
