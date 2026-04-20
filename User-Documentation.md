@@ -46,9 +46,10 @@ Notes:
 ### Browse Items
 
 1. Select **Items**
-2. Select **Select Item**
-3. Choose **Browse all items**
-4. Select an item from the list
+2. Select **Search/Browse Items**
+3. You may filter by a location
+4. Key through or search the list of items
+5. Select an item from the list
 
 ### Item Actions
 
