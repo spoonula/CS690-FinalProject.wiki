@@ -20,9 +20,7 @@ dotnet --version
 
 ## Download the Application
 
-1. Go to the Releases page:
-
-https://github.com/spoonula/CS690-FinalProject/releases
+1. Go to the [Releases](https://github.com/spoonula/CS690-FinalProject/releases) page:
 
 2. Select the latest release
 
