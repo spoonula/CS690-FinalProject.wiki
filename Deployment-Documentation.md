@@ -10,7 +10,7 @@ This guide explains how to download, build, and run the application.
 
 Before running the application, make sure you have:
 
-- .NET SDK installed (version compatible with the project)
+- .NET SDK version 10
 - A terminal or command prompt
 
 You can verify your .NET installation with:
