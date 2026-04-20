@@ -29,7 +29,6 @@ https://github.com/spoonula/CS690-FinalProject/releases
 3. Download the **Source code (zip)** file
 
 4. Extract the zip file to a location on your machine
-```
 
 ## Run the Application
 
