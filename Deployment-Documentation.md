@@ -14,32 +14,32 @@ Before running the application, make sure you have:
 - A terminal or command prompt
 
 You can verify your .NET installation with:
-`dotnet --version`
+```dotnet --version```
 
 ## Download the Application
 
 Clone the repository:
-`git clone https://github.com/spoonula/CS690-FinalProject.git`
+```git clone https://github.com/spoonula/CS690-FinalProject.git```
 
 Navigate to the project directory:
-`cd CS690-FinalProject/InventoryApp`
+```cd CS690-FinalProject/InventoryApp```
 
 ## Install Dependencies
 
 Restore required packages:
-`dotnet restore`
+```dotnet restore```
 
 ## Run the Application
 
 Start the application with:
-`dotnet run`
+```dotnet run```
 
 The application will open in the terminal and display the main menu.
 
 ## Build the Application
 
 To build the project:
-`dotnet build`
+```dotnet build```
 
 ## Data and Report Files
 
