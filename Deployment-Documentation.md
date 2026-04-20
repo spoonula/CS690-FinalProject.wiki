@@ -30,25 +30,22 @@ Navigate to the project directory:
 cd CS690-FinalProject/InventoryApp
 ```
 
-## Install Dependencies
-
-Restore required packages:
-```
-dotnet restore
-```
-
 ## Run the Application
 
-Start the application with:
+From the project directory, run:
+
 ```
 dotnet run
 ```
 
-The application will open in the terminal and display the main menu.
+This command will automatically restore dependencies and build the project if needed.
 
-## Build the Application
+The application will start and display the main menu.
 
-To build the project:
+## Build the Application (Optional)
+
+To build the project without running it:
+
 ```
 dotnet build
 ```
