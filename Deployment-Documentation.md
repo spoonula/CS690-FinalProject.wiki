@@ -20,14 +20,15 @@ dotnet --version
 
 ## Download the Application
 
-Clone the repository:
-```
-git clone https://github.com/spoonula/CS690-FinalProject.git
-```
+1. Go to the Releases page:
 
-Navigate to the project directory:
-```
-cd CS690-FinalProject/InventoryApp
+https://github.com/spoonula/CS690-FinalProject/releases
+
+2. Select the latest release
+
+3. Download the **Source code (zip)** file
+
+4. Extract the zip file to a location on your machine
 ```
 
 ## Run the Application
