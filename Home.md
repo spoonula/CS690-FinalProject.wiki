@@ -83,3 +83,8 @@ Prototype is available here: (https://excalidraw.com/#json=zSCtXnXxpj8PU7PgjYQ-k
 - [Activity Diagrams](https://github.com/spoonula/CS690-FinalProject/wiki/Design#activity-diagrams)
 - [UI](https://github.com/spoonula/CS690-FinalProject/wiki/Design#UI)
 - [Architecture Diagram](https://github.com/spoonula/CS690-FinalProject/wiki/Design#architecture-diagram)
+
+## Documentation
+- [User Documentation](https://github.com/spoonula/CS690-FinalProject/wiki/User-Documentation)
+- [Deployment Documentation](https://github.com/spoonula/CS690-FinalProject/wiki/Deployment-Documentation)
+- [Development Documentation](https://github.com/spoonula/CS690-FinalProject/wiki/Developer-Documentation)
