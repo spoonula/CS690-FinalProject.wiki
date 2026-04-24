@@ -14,13 +14,15 @@ Before running the application, make sure you have:
 - A terminal or command prompt
 
 You can verify your .NET installation with:
+
 ```
 dotnet --version
 ```
 
 ## Download the Application
 
-1. Go to the [Releases](https://github.com/spoonula/CS690-FinalProject/releases) page:
+1. Go to the Releases page:
+https://github.com/spoonula/CS690-FinalProject/releases
 
 2. Select the latest release
 
@@ -55,9 +57,12 @@ dotnet build
 The application automatically creates the following folders and files:
 
 ### Data Files
+
 ```
 Data/items.json
 Data/locations.json
+Data/borrowers.json
+Data/loans.json
 ```
 
 These files store all application data.
@@ -74,7 +79,8 @@ CSV reports are generated and saved here.
 
 - Required data files are created automatically if they do not exist
 - The application starts with an empty inventory
-- You can immediately begin creating items and locations
+- You can immediately begin creating items, locations, and borrowers
+- Loan tracking becomes available once items and borrowers are created
 
 ## Notes
 
