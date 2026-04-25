@@ -107,6 +107,7 @@ Responsible for:
 - Updating items
 - Deleting items
 - Assigning/removing locations
+- Bulk reassignment of item locations
 - Validating item data
 - Persisting changes
 
@@ -120,6 +121,11 @@ Responsible for:
 - Deleting locations
 - Validating uniqueness
 
+Key behaviors:
+
+- A location can only be deleted if it contains no items
+- Location deletion is coordinated with item reassignment logic in the UI layer
+
 ### BorrowersManager
 
 Responsible for:
@@ -129,6 +135,11 @@ Responsible for:
 - Updating borrowers
 - Deleting borrowers
 - Enforcing name uniqueness
+
+Key behaviors:
+
+- A borrower can only be deleted if they have no active loans
+- Borrower deletion is coordinated with loan resolution logic in the UI layer
 
 ### LoansManager
 
@@ -144,6 +155,7 @@ Key behaviors:
 
 - Prevents duplicate active loans per item
 - Tracks loan lifecycle via `ReturnedDate`
+- Supports batch return operations
 
 ### ReportsManager
 
@@ -200,7 +212,8 @@ Menus:
 
 - Handle input/output only
 - Delegate logic to managers
-- Do not contain business rules
+- Coordinate multi-step workflows
+- Do not contain core business rules
 
 ## Data Relationships
 
@@ -211,7 +224,7 @@ Menus:
 Notes:
 
 - Location is cleared when item is loaned
-- Location can be reassigned on return
+- Location is reassigned on return via shared UI flow
 - Borrower names are resolved dynamically
 
 ## Loan Lifecycle
@@ -222,7 +235,64 @@ Notes:
 4. Item location is cleared
 5. User marks item as returned
 6. Return date is recorded
-7. Optional location reassignment
+7. User is prompted to optionally assign a return location
+8. Location is updated if selected
+
+## Deletion Workflows
+
+### Location Deletion
+
+Behavior:
+
+- A location **cannot be deleted** if it contains items
+- If items exist, the user must resolve them before deletion
+
+Resolution options:
+
+- Transfer items to an existing location (only shown if available)
+- Create a new location and transfer items
+- Clear the location from all items (set to null)
+- Cancel
+
+After resolution:
+
+- User is prompted again to confirm deletion
+
+Design notes:
+
+- UI handles resolution flow
+- `ItemManager` performs bulk reassignment
+- `LocationsManager` performs final deletion
+
+### Borrower Deletion
+
+Behavior:
+
+- A borrower **cannot be deleted** if they have active loans
+- If loans exist, the user must resolve them first
+
+Resolution options:
+
+- Return all loaned items
+- Remove loaned items from inventory
+- Cancel
+
+Return flow:
+
+- Uses the same return interface as `ItemsMenu`
+- For each item:
+- Mark as returned
+- Prompt for optional return location
+
+After resolution:
+
+- User is prompted again to confirm deletion
+
+Design notes:
+
+- Ensures consistency with item-level return behavior
+- Avoids duplicating return logic
+- Uses batch-first approach with per-item confirmation
 
 ## Reports
 
@@ -288,7 +358,9 @@ Benefits:
 
 - Item creation and uniqueness
 - Location assignment/removal
+- Location deletion constraints
 - Borrower uniqueness
+- Borrower deletion constraints
 - Loan creation and constraints
 - Loan return lifecycle
 - Report filtering and output
@@ -322,6 +394,7 @@ Benefits:
 - **Nullable LocationId** for flexibility
 - **Loan model instead of flags** for lifecycle tracking
 - **Manager pattern** for separation of concerns
+- **UI-coordinated workflows** for complex operations (delete, return)
 - **Centralized reporting service** for reuse
 - **JSON storage** for simplicity
 - **Constructor-based file paths** for testability
@@ -331,4 +404,3 @@ Benefits:
 - Single-user application
 - No external services or database
 - Local JSON storage
-- Designed for clarity, extensibility, and testability
