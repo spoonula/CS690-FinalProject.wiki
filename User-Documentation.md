@@ -79,6 +79,38 @@ Displays:
 - Loan Date (if loaned)
 - Expected Return Date (if loaned)
 
+### Update an Item
+
+1. Select **Items**
+2. Select **Search/Browse Items**
+3. Find and select an item
+4. Select **Update Item**
+5. Update one or more of the following:
+- Item name
+- Description
+- Estimated value
+6. Confirm your changes
+
+Notes:
+
+- Item names must remain unique
+- You can keep existing values by accepting the defaults
+- Location changes are handled separately using **Assign / Change Location**
+
+### Delete an Item
+
+1. Select Items
+2. Select Search/Browse Items
+3. Find and select an item
+4. Select Delete Item
+5. Confirm deletion
+
+Notes:
+
+- Deleting an item permanently removes it from inventory
+- Any associated loan history will also be removed
+- This action cannot be undone
+
 ### Assign or Change Location
 
 1. Open an item
